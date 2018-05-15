@@ -1,2 +1,2 @@
+## Test
 ## [[Home]]
-## [[Supported platforms|RIOT-Platforms]]
